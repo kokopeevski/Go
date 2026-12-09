@@ -1,0 +1,116 @@
+[
+  {
+    "type": "system",
+    "command": "status",
+    "status": "SUCCESS",
+    "executed_at": "2026-12-03T15:03:25.648719+02:00"
+  },
+  {
+    "type": "user",
+    "command": "User text message",
+    "status": "SUCCESS",
+    "executed_at": "2026-12-03T15:03:25.6503+02:00"
+  },
+  {
+    "type": "system",
+    "command": "whoami",
+    "status": "SUCCESS",
+    "executed_at": "2026-12-03T15:03:25.661158+02:00"
+  },
+  {
+    "type": "system",
+    "command": "whoami",
+    "status": "SUCCESS",
+    "executed_at": "2026-12-03T15:12:13.693689+02:00"
+  },
+  {
+    "type": "system",
+    "command": "status",
+    "status": "SUCCESS",
+    "executed_at": "2026-12-03T15:22:06.041771+02:00"
+  },
+  {
+    "type": "user",
+    "command": "Проверка на логването в stdout - стъпка 1",
+    "status": "SUCCESS",
+    "executed_at": "2026-12-03T15:22:06.043108+02:00"
+  },
+  {
+    "type": "system",
+    "command": "time",
+    "status": "SUCCESS",
+    "executed_at": "2026-12-03T15:22:06.043964+02:00"
+  },
+  {
+    "type": "system",
+    "command": "hostname",
+    "status": "SUCCESS",
+    "executed_at": "2026-12-03T15:22:06.044913+02:00"
+  },
+  {
+    "type": "system",
+    "command": "whoami",
+    "status": "SUCCESS",
+    "executed_at": "2026-12-03T15:22:06.052988+02:00"
+  },
+  {
+    "type": "system",
+    "command": "nevalidna_komanda",
+    "status": "FAILED: unknown system command: 'nevalidna_komanda'",
+    "executed_at": "2026-12-03T15:22:06.053882+02:00"
+  },
+  {
+    "type": "user",
+    "command": "След невалидната команда агентът продължава нормално!",
+    "status": "SUCCESS",
+    "executed_at": "2026-12-03T15:22:06.054615+02:00"
+  },
+  {
+    "type": "unknown_type",
+    "command": "Грешен тип команда",
+    "status": "INVALID: invalid command type: expected 'system' or 'user'",
+    "executed_at": "2026-12-03T15:22:06.055676+02:00"
+  },
+  {
+    "type": "system",
+    "command": "pwd",
+    "status": "SUCCESS",
+    "executed_at": "2026-12-03T15:22:06.104218+02:00"
+  },
+  {
+    "type": "system",
+    "command": "files",
+    "status": "SUCCESS",
+    "executed_at": "2026-12-03T15:22:06.1177+02:00"
+  },
+  {
+    "type": "system",
+    "command": "disk",
+    "status": "SUCCESS",
+    "executed_at": "2026-12-03T15:22:06.129099+02:00"
+  },
+  {
+    "type": "system",
+    "command": "uptime",
+    "status": "SUCCESS",
+    "executed_at": "2026-12-03T15:22:06.195349+02:00"
+  },
+  {
+    "type": "user",
+    "command": "Аз съм Коко",
+    "status": "SUCCESS",
+    "executed_at": "2026-12-03T15:37:58.063585+02:00"
+  },
+  {
+    "type": "system",
+    "command": "hostname",
+    "status": "SUCCESS",
+    "executed_at": "2026-12-04T00:34:12.214294+02:00"
+  },
+  {
+    "type": "system",
+    "command": "whoami",
+    "status": "SUCCESS",
+    "executed_at": "2026-12-04T00:34:12.224722+02:00"
+  }
+]

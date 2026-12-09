@@ -1,0 +1,50 @@
+[
+  {
+    "type": "system",
+    "command": "status"
+  },
+  {
+    "type": "user",
+    "command": "Проверка на логването в stdout - стъпка 1"
+  },
+  {
+    "type": "system",
+    "command": "time"
+  },
+  {
+    "type": "system",
+    "command": "hostname"
+  },
+  {
+    "type": "system",
+    "command": "whoami"
+  },
+  {
+    "type": "system",
+    "command": "nevalidna_komanda"
+  },
+  {
+    "type": "user",
+    "command": "След невалидната команда агентът продължава нормално!"
+  },
+  {
+    "type": "unknown_type",
+    "command": "Грешен тип команда"
+  },
+  {
+    "type": "system",
+    "command": "pwd"
+  },
+  {
+    "type": "system",
+    "command": "files"
+  },
+  {
+    "type": "system",
+    "command": "disk"
+  },
+  {
+    "type": "system",
+    "command": "uptime"
+  }
+]
